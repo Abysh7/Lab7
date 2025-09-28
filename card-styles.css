@@ -1,0 +1,76 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fadbf4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+}
+
+.badge {
+    background-color: #e771d0;
+    color: rgb(2, 1, 1);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-family: inherit; /* Hereda la fuente del body */
+}
+
+.product-image {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-name {
+    color:#9c439c;
+    margin: 10px 0;
+    font-size: 22px;
+    font-weight: 600; /* Más negrita */
+}
+
+.description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.price {
+    color: #d845b1;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.buy-button {
+    background-color: #8f106b;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    font-family: inherit; /* Hereda la fuente del body */
+}
+
+
+
+
